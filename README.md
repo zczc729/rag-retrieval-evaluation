@@ -1243,7 +1243,7 @@ gold/gold_label_final.csv
 ## 6. Run Full Benchmark
 
 ```text
-08_gold_label_full_benchmark_functional.ipynb
+08_full_pipeline.ipynb
 ```
 
 마지막 Cell에서 입력 파일과 설정값을 지정합니다.
