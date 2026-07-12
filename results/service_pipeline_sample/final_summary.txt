@@ -1,0 +1,19 @@
+Final Retrieval Benchmark Summary
+=================================
+Run ID: 20260710_142943
+Gold: gold/gold_label_final.csv
+Chunks: data/chunks.csv
+Gold threshold: relevance >= 2
+Queries: 30
+Chunks: data/chunks.csv
+
+Best model by nDCG@K@10:
+- reranker_bge_reranker_v2_m3__bm25_jina_bge
+- model key: reranker_bge_reranker_v2_m3__bm25_jina_bge
+- nDCG@K: 0.875679
+- Hit@10: 1.000000
+- Recall@10: 0.933333
+- MRR@10: 0.940000
+
+Output directory:
+results/service_pipeline_sample

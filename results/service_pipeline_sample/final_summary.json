@@ -1,0 +1,19 @@
+{
+  "run_id": "20260710_142943",
+  "gold_path": "gold/gold_label_final.csv",
+  "chunks_path": "data/chunks.csv",
+  "output_dir": "results/service_pipeline_sample",
+  "gold_threshold": 2,
+  "num_queries": 30,
+  "num_chunks": 1833,
+  "select_k": 10,
+  "select_metric": "nDCG@K",
+  "best_model": "reranker_bge_reranker_v2_m3__bm25_jina_bge",
+  "best_model_display": "reranker_bge_reranker_v2_m3__bm25_jina_bge",
+  "best_score": 0.8756787882720897,
+  "best_hit_at_k": 1.0,
+  "best_recall_at_k": 0.9333333333333333,
+  "best_mrr_at_k": 0.94,
+  "started_at": "2026-07-10T14:29:43.855604",
+  "finished_at": "2026-07-10T14:39:03.192428"
+}

@@ -1,0 +1,2 @@
+﻿model,threshold,K,num_queries,Hit@K,Recall@K,Precision@K,MRR@K,nDCG@K,pipeline_stage,model_display
+reranker_bge_reranker_v2_m3__bm25_jina_bge,2,10,30,1.0,0.9333333333333333,0.19,0.94,0.8756787882720897,Reranker,reranker_bge_reranker_v2_m3__bm25_jina_bge
