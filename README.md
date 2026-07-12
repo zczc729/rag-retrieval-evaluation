@@ -1,4 +1,5 @@
 # RAG Retrieval Evaluation Lab
+### Gold-Label Benchmark for Retriever and Re-ranker Evaluation
 
 > 개인정보 보호 및 소프트웨어 보안 문서를 기반으로 BM25, Dense Retrieval, Hybrid Search, Re-ranker의 검색 성능을 동일한 Gold Label 기준에서 비교하는 Retrieval 평가 프로젝트입니다.  
 > 문서와 Gold Label을 입력하면 전체 검색 모델을 실행하고, 정량 평가부터 최종 모델 선정과 실패 사례 분석까지 자동으로 수행합니다.
