@@ -1,0 +1,10 @@
+﻿K,Hit@K,Recall@K,Precision@K,MRR@K,nDCG@K,hit_count,gold_count,model,query_id,query,threshold,case_type
+10,1.0,1.0,0.2,1.0,1.0,2,2,reranker_bge_reranker_v2_m3__bm25_jina_bge,q001_l1,공동현관 출입번호는 개인정보에 해당하나요?,2,success
+10,1.0,1.0,0.2,1.0,1.0,2,2,reranker_bge_reranker_v2_m3__bm25_jina_bge,q001_l2,아파트 현관 비밀번호도 개인정보로 봐야 하나요?,2,success
+10,1.0,1.0,0.2,1.0,1.0,2,2,reranker_bge_reranker_v2_m3__bm25_jina_bge,q009_l2,앱이 지문정보 자체가 아니라 본인인증 성공 여부만 받는 경우에도 민감정보를 처리하는 건가요?,2,success
+10,1.0,1.0,0.2,1.0,1.0,2,2,reranker_bge_reranker_v2_m3__bm25_jina_bge,q009_l1,스마트폰 지문 인증 결과값은 민감정보에 해당하나요?,2,success
+10,1.0,1.0,0.2,1.0,1.0,2,2,reranker_bge_reranker_v2_m3__bm25_jina_bge,q008_l3,"회사가 4대보험 가입, 급여 원천징수, 단체보험 가입 업무를 위해 직원의 주민등록번호를 수집하는 것은 허용되나요?",2,success
+10,1.0,0.5,0.1,0.5,0.38685280723454163,1,2,reranker_bge_reranker_v2_m3__bm25_jina_bge,q004_l1,차량사고 가해자의 CCTV 영상을 피해자에게 제공할 수 있나요?,2,partial
+10,1.0,0.5,0.1,1.0,0.6131471927654584,1,2,reranker_bge_reranker_v2_m3__bm25_jina_bge,q010_l1,개인정보 국외이전 시 정보주체의 동의를 받아야 하나요?,2,partial
+10,1.0,0.5,0.1,1.0,0.6131471927654584,1,2,reranker_bge_reranker_v2_m3__bm25_jina_bge,q010_l2,고객 개인정보를 해외 업체에 이전하려면 별도 동의가 필요한가요?,2,partial
+10,1.0,0.5,0.1,0.2,0.23719771276929622,1,2,reranker_bge_reranker_v2_m3__bm25_jina_bge,q010_l3,온라인 쇼핑몰이 고객 커뮤니티와 교육 운영을 위해 개인정보를 해외 서비스로 이전하려는 경우 처리방침에 공개하는 것만으로 충분한가요?,2,partial

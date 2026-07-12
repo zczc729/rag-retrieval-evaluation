@@ -1,0 +1,1 @@
+﻿model,query_id,query,K,Hit@K,Recall@K,Precision@K,MRR@K,nDCG@K,num_gold_chunks,num_found_gold_chunks,first_hit_rank,top1_chunk_id,top1_relevant,top1_score,gold_chunk_ids,found_gold_chunk_ids,missing_gold_chunk_ids,retrieved_topk_chunk_ids,case_type

@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+tqdm
+PyMuPDF
+rank-bm25
+torch
+transformers
+sentence-transformers
+scikit-learn
+jupyter
+ipykernel
