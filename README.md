@@ -11,14 +11,14 @@ Hybrid Search 및 Reranking의 검색 성능을 정량적으로 비교하고
 ## 핵심 결과
 ![Retrieval Performance Comparison](assets/retrieval-performance-comparison.png)
 
-> nDCG@10 기준 검색 파이프라인 8개 비교 · Relevance = 2 · 평가 질의 30개
+> nDCG@10 기준 검색 파이프라인 8개 비교 · Relevance ≥ 2 · 평가 질의 30개
 
 | 항목 | 결과 |
 |---|---:|
 | 평가 문서 | 개인정보·보안 공개 PDF 6종 |
 | 청크 | 1,833개 |
 | 평가 질의 | 30개 |
-| 정답 청크 | 61개 |
+| 직접 근거 질의–청크 쌍 | 61개(고유 청크 17개) |
 | 비교 파이프라인 | 8개 |
 | 최종 Hit@10 | **1.0000** |
 | 최종 Recall@10 | **0.9333** |
@@ -26,7 +26,7 @@ Hybrid Search 및 Reranking의 검색 성능을 정량적으로 비교하고
 | 최종 nDCG@10 | **0.8757** |
 | BM25 대비 nDCG@10 | **약 32.0% 개선** |
 
-최종 구성은 다음과 같습니다.
+최종 평가는 직접 근거(Relevance ≥ 2)를 관련으로 집계했습니다. `08_full_pipeline`의 최종 구성은 다음과 같습니다.
 
 ```text
 BM25 + BGE-M3 + Jina-v3
@@ -108,7 +108,7 @@ jupyter notebook
 
 - 평가 질의는 30개로, 대규모 일반화 성능을 보장하지 않습니다.
 - Gold Label은 사람이 직접 검토했지만 단일 평가자 기준입니다.
-- `01~07` 단계별 실험 결과와 `08_full_pipeline` 재실행 결과는 후보 구성 방식이 달라 소수점 수준의 차이가 있습니다.
+- `01~07` 단계별 실험은 BM25+Jina RRF 후보에 BGE Reranker를 적용해 nDCG@10 0.8745를 기록했습니다. `08_full_pipeline`의 최종 평가는 BM25·Jina-v3·BGE-M3 3-way RRF 후보를 같은 Reranker로 재정렬해 0.8757을 기록했습니다.
 - 본 README의 최종 수치는 `08_full_pipeline` 실행 결과를 기준으로 합니다.
 
 상세 분석은 [`docs/benchmark_report.md`](docs/benchmark_report.md)에서 확인할 수 있습니다.
