@@ -1,6 +1,10 @@
-# RAG Retrieval Evaluation Lab
+# RAG RetrieverBench
 
-> **Gold Label 기반으로 BM25, Dense Retrieval, Hybrid Search, Re-ranker를 동일 조건에서 비교한 Retrieval Benchmark 프로젝트**
+**Retrieval Benchmark · Gold Label · Quantitative Evaluation**
+
+동일한 Gold Label과 평가 조건을 기반으로 BM25, Dense Retrieval,
+Hybrid Search 및 Reranking의 검색 성능을 정량적으로 비교하고
+질의별 실패 원인을 분석하는 Retrieval Benchmark 프로젝트입니다.
 
 ![nDCG@10 comparison](assets/ndcg_at_10.png)
 
