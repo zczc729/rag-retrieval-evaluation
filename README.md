@@ -9,6 +9,9 @@ Hybrid Search 및 Reranking의 검색 성능을 정량적으로 비교하고
 ![nDCG@10 comparison](assets/ndcg_at_10.png)
 
 ## 핵심 결과
+![Retrieval Performance Comparison](assets/retrieval-performance-comparison.png)
+
+> nDCG@10 기준 검색 파이프라인 8개 비교 · Relevance = 2 · 평가 질의 30개
 
 | 항목 | 결과 |
 |---|---:|
